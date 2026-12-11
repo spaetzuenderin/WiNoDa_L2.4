@@ -217,16 +217,34 @@ They also support Kai’s digitisation project as taxonomic expert (Susan) and d
 ## 1. Data integration, enrichment and contextualisation  
 
 Kai, Susan, Anita, Dave and Winnie are meeting at the museum café.
-![Anita, Kai, Susan, Winnie and Dave are sitting around a table. They hold coffee mugs and there's a muffin on the table](1_Coffee-table.png) 
 
-@Kai(```<p>I’ve been working with our collection data for years, but I keep running into the same problem. We have information about our specimens in our collection database, but there is also relevant information in taxonomic databases, authority files, observation databases and other sources.</p>
-<p> The problem is that these sources were created independently and use different structures, terms and identifiers. So although the information belongs together, it is difficult to connect the records and use all these sources together. I keep wondering: how can we bring these different sources together in a meaningful way?</p>```)
+![Anita, Kai, Susan, Winnie and Dave are sitting around a table. They hold coffee mugs and there's a muffin on the table](images/1_Coffee-table.png)
+@Kai(```
+<p>
+I’ve been working with our collection data for years, but I keep running into the same problem. We have information about our specimens in our collection database, but there is also relevant information in taxonomic databases, authority files, observation databases and other sources.
+</p>
+<p> 
+The problem is that these sources were created independently and use different structures, terms and identifiers. So although the information belongs together, it is difficult to connect the records and use all these sources together. I keep wondering: how can we bring these different sources together in a meaningful way?
+</p>
+```)
 
-@Susan(```<p>I know just what you mean. <br>There are a lot of occurrence observations in the older literature that are recorded simply as place names. Many of these places have since been renamed, or their administrative boundaries have changed. <br>It is very difficult to run large-scale data analyses on such data. There must be a way to connect these old place names to standardised geographical information.</p>```)
+@Susan(```
+<p>
+I know just what you mean. <br>There are a lot of occurrence observations in the older literature that are recorded simply as place names. Many of these places have since been renamed, or their administrative boundaries have changed. 
+<br>
+It is very difficult to run large-scale data analyses on such data. There must be a way to connect these old place names to standardised geographical information.
+</p>
+```)
 
 
 @Anita(```
-<p>I have a similar problem. <br>In archaeology, findings are often published separately. A digging site can yield lots of different information – pottery shards, remains of buildings, human or animal remains, tools, jewellery and plant remains.</p><p> But publications usually focus on one topic, so the findings are published separately and remain disconnected. It would be really useful to bring all this information together and see it in the context of the same site.</p>```)
+<p>
+I have a similar problem. <br>In archaeology, findings are often published separately. A digging site can yield lots of different information – pottery shards, remains of buildings, human or animal remains, tools, jewellery and plant remains.
+</p>
+<p> 
+But publications usually focus on one topic, so the findings are published separately and remain disconnected. It would be really useful to bring all this information together and see it in the context of the same site.
+</p>
+```)
 
 @Winnie_(```
 <p>
@@ -1508,9 +1526,9 @@ They help
 
 > [!TIP]
 >  **PIDs are treated extensively in the WiNoDa courses on**
->> **Reusing Object-related Research Data.** 2026 by Sophie Kobialka (ORCID: https://orcid.org/0000-0002-6255-0652) as part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0. (DOI forthcoming)
->
->>**Searching for object-related research data.** (forthcoming)
+>> **Reusing Object-related Research Data.** 2026 by Sophie Kobialka (ORCID: https://orcid.org/0000-0002-6255-0652) as part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0. (DOI forthcoming.)
+>and
+>>**Searching for object-related research data.** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947), all of whom are part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.(DOI forthcoming.)
 
 
 
