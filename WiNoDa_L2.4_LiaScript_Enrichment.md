@@ -203,7 +203,7 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 - **03\_005\_0721** | Learners are able to apply norm data.
 </details>
 
-## Protagonists
+## Our protagonists
 Let's introduce our protagonists - their questions and anwsers will guide you through this course:
 
 ![A brick toy minifigure of the WiNoDa persona Kai with blond hair, a beard and a brown cardigan. Kai is introduced as a Collection Curator in a Natural History museum, with experience in digitising object collections who wants to stay up-to-date in his field.](images/Kai_protagonist.png) Kai, a collection curator at the Natural History Museum, wants to digitise his collections.
