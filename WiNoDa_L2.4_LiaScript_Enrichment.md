@@ -210,7 +210,7 @@ Let's introduce our protagonists - their questions and anwsers will guide you th
 ![A brick toy minifigure of the WiNoDa persona Anita with reddish hair in a ponytail and an orange jacket. Anita is introduced as a 2nd year PhD student in archeobotany with deep theoretical knowledge but  limited practical experience.](images/Anita_protagonist.png) and Anita, a graduate student in archaeobotany,work with data from the museum collection. 
 They also support Kai’s digitisation project as taxonomic expert (Susan) and data entry staff (Anita).
 
-![A brick toy minifigure of the WiNoDa Helpdesk persona Winnie with curly black hair and a pink sweater. Winnie is introduced as a Data Steward with a background in marine biology and expertise in Research Data Management, Open Science, Fair data publishing and more.](images/Winnie_protagonist.PNG) The team is backed up by Winnie, who works as a data steward at a data competency centre.
+![A brick toy minifigure of the WiNoDa Helpdesk persona Winnie with curly black hair and a pink sweater. Winnie is introduced as a Data Steward with a background in marine biology and expertise in Research Data Management, Open Science, Fair data publishing and more.](images/Winnie_protagonist.png) The team is backed up by Winnie, who works as a data steward at a data competency centre.
 
 
 # Part 1: *Why* should we enrich data?
