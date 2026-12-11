@@ -200,17 +200,17 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 ## Protagonists
 Let's introduce our protagonists - their questions and anwsers will guide you through this course:
 
-![Kai](images/Kai_protagonist.png) Kai, a collection curator at the Natural History Museum, wants to digitise his collections.
+![A brick toy minifigure of the WiNoDa persona Kai with blond hair, a beard and a brown cardigan. Kai is introduced as a Collection Curator in a Natural History museum, with experience in digitising object collections who wants to stay up-to-date in his field.](images/Kai_protagonist.png) Kai, a collection curator at the Natural History Museum, wants to digitise his collections.
 
-![Dave](images/Dave_protagonist.png) Dave, a Data Scientist at the museum, lends a lot of support and technical expertise for optimising digital workflows to this project.
+![A brick toy minifigure of the WiNoDa persona Dave with spiky brown hair and a blue hoody. Dave is introduced as a Data Scientist with expertise in data analysis. He only recently joined the staff of a Natural History Museum and has yet little knowledge of collection-related data.](images/Dave_protagonist.png) Dave, a Data Scientist at the museum, lends a lot of support and technical expertise for optimising digital workflows to this project.
 
 
-![Susan](images/Susan_protagonist.png) Susan, a distinguished entomologist, 
+![A brick toy minifigure of the WiNoDa persona Susan with wavy white hair and a green cardigan. Susan is introduced as a Senior Scientist. She is renowned for her expertise in Biology, especially Dragonflies. but has gaps in digital methods and technologies.](images/Susan_protagonist.png) Susan, a distinguished entomologist, 
 
-![Anita](images/Anita_protagonist.png) and Anita, a graduate student in archaeobotany,work with data from the museum collection. 
+![A brick toy minifigure of the WiNoDa persona Anita with reddish hair in a ponytail and an orange jacket. Anita is introduced as a 2nd year PhD student in archeobotany with deep theoretical knowledge but  limited practical experience.](images/Anita_protagonist.png) and Anita, a graduate student in archaeobotany,work with data from the museum collection. 
 They also support Kai’s digitisation project as taxonomic expert (Susan) and data entry staff (Anita).
 
-![Winnie](images/Winnie_protagonist.PNG) The team is backed up by Winnie, who works as a data steward at a data competency centre.
+![A brick toy minifigure of the WiNoDa Helpdesk persona Winnie with curly black hair and a pink sweater. Winnie is introduced as a Data Steward with a background in marine biology and expertise in Research Data Management, Open Science, Fair data publishing and more.](images/Winnie_protagonist.PNG) The team is backed up by Winnie, who works as a data steward at a data competency centre.
 
 
 # Part 1: *Why* should we enrich data?
