@@ -1,13 +1,19 @@
 <!--
 author:   Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879)
 email:    asta.vonschroeder@dainst.de, alschwartz@gfbio.org
-version:  0.0.1
+version:  1
 
 language: en
 
 narrator: English Female
 
 comment:  **Enrichment & contextualisation of object-related collection data** was created as self-paced online course for the WiNoDa Knowledge Lab. CC BY 4.0 2026
+
+license: CC BY 4.0
+
+logo: images/L2.4_Title-image_framed.png
+
+icon: images/Attribution/WiNoDa-logo.png
 
 link:     https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.css
 
@@ -321,6 +327,9 @@ A data record rarely exists in isolation. Its meaning can depend on where, when,
 
 
 ### Quiz 1
+
+<article class="persona--winnie">
+
 <!---
 style
 .lia-figure {
@@ -458,6 +467,9 @@ data-text-solved="Well done!"
 
 </div>
 </section>
+
+</article>
+
 
 ## 2. Goals and Benefits of Data Integration
 ![Our protagonists sit around a table in the museum cafeteria. All of them have mugs or drinks. Winnie holds up her hand as if explaining something.](images/1_Coffee-Round_Anita.png)
@@ -615,6 +627,8 @@ DiSSCo therefore illustrates that data integration does not require **centralisi
 
 ### Quiz 2
 
+<article class="persona--winnie">
+
 <!---
 style
 .lia-figure {
@@ -706,6 +720,7 @@ WiNoDa_02_011_0417a_Multiple-Choice_4 --->
 
 </section>
 
+</article>
 
 ## 3. Relation to Open Science practices
 
@@ -801,6 +816,9 @@ Sharing enriched data helps create a research ecosystem in which existing data c
 >>Wilkinson, M. D., Dumontier, M., Aalbersberg, Ij. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., Da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., … Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1), 160018. https://doi.org/10.1038/sdata.2016.18
 
 ### Quiz 3
+
+<article class="persona--winnie">
+
 <!---
 style
 .lia-figure {
@@ -885,7 +903,7 @@ Why can sharing enriched data be described as “giving back” to the research 
 [( )] Because every shared dataset must be merged into one central research database.
 </section>
 
-
+</article>
 
 ## 4. Challenges in Data Integration
 
@@ -996,6 +1014,8 @@ width="100%"-->
 </div>
 
 ### Quiz 4
+
+<article class="persona--winnie">
 
 <!---
 style
@@ -1123,6 +1143,7 @@ data-text-failed="Not quite. The three correct answers are the use of controlled
 
 </section>
 
+</article>
 
 ## 5. Controlled Vocabularies
 ![Our protagonists sit around a table in the museum cafeteria. All of them have mugs or drinks. Winnie holds up her hand as if explaining something.](images/2_Coffee-table.png)
@@ -1163,6 +1184,8 @@ A **controlled vocabulary** is an agreed list of terms used to describe concepts
 
 
 ### Quiz 5
+
+<article class="persona--winnie">
 <!---
 style
 .lia-figure {
@@ -1333,6 +1356,8 @@ data-text-failed="Not quite. CIDOC CRM is a conceptual model or ontology. It hel
 
 </section>
 
+</article>
+
 ## 6. Authority data
 ### Benefits
 @AnitaH(```What is authority data, and how does it help with data integration?```)
@@ -1377,6 +1402,9 @@ By bringing together name variants and distinguishing between similar entities, 
 
 
 ### Quiz 6
+
+<article class="persona--winnie">
+
 <!---
 style
 .lia-figure {
@@ -1482,6 +1510,7 @@ data-text-failed="Not quite. Authority data are intended to support the reliable
 
 </section>
 
+</article>
 
 ## 7. Benefits of Persistent identifiers
 
@@ -1612,6 +1641,8 @@ width="100%"-->
 
 ### Quiz 7
 
+<article class="persona--winnie">
+
 <!---
 style
 .lia-figure {
@@ -1741,6 +1772,8 @@ data-text-failed="Not quite. A PID supports identification and linking, but it d
 
 </section>
 
+</article>
+
 ## 8. Integrating heterogeneous data sources
 
 ![Our protagonists sit around a table in the museum cafeteria. All of them have mugs or drinks. Winnie holds up her hand as if explaining something.](images/3_Coffee-Round_Kai.png)
@@ -1815,9 +1848,9 @@ Integration should therefore make connections clearer without hiding important d
 </p>
 ```)
 
-### Example 2: Biodiversity
+### TO-DO: Example 2: Biodiversity
 
-@ExampleB(```TODO```)
+@ExampleB(```TODO Kristin/GFBio```)
 
 ### Example 3: Natural History Collections
 
@@ -1837,6 +1870,8 @@ For example, one institution’s “locality” might refer to a precise collect
 ```)
 
 ### Quiz 8
+
+<article class="persona--winnie">
 
 <!---
 style
@@ -1865,10 +1900,11 @@ Klick the arrows on the green button to proceed.
 </div>
 </div>
 
+
 {{1-2}}
 <section>
 
-<!-- question 1: 02_011_0434_Multiple-Choice_1 -->
+<!--- question 1: 02_011_0434_Multiple-Choice_1 --->
 
 **What is meant by "integrating heterogeneous data sources"?**
 
@@ -1892,10 +1928,11 @@ data-text-failed="Not quite. Integration does not necessarily mean centralising 
 
 </section>
 
+
 {{2-3}}
 <section>
 
-<!-- question 2: 02_011_0434_Multiple-Choice_2 -->
+<!--- question 2: 02_011_0434_Multiple-Choice_2 --->
 
 **Why must we check the meaning of fields and terms before connecting records from different sources?** 
 
@@ -1921,10 +1958,11 @@ data-text-failed="Not quite. Different terminology does not automatically make r
 
 </section>
 
+
 {{3-4}}
 <section>
 
-<!-- question 3: 02_011_0434_Multiple-Choice_3 -->
+<!--- question 3: 02_011_0434_Multiple-Choice_3 --->
 
 **What is the role of standards such as ABCD or Darwin Core in data integration?**
 
@@ -1948,10 +1986,11 @@ data-text-failed="Not quite. These standards support comparability and exchange,
 
 </section>
 
+
 {{4-5}}
 <section>
 
-<!-- question 4: 02_011_0434_Multiple-Choice_4 -->
+<!--- question 4: 02_011_0434_Multiple-Choice_4 --->
 
 **Which statement about automating the process of connecting information from different sources is true?**
 
@@ -1974,6 +2013,9 @@ data-text-failed="Not quite. Automated methods can help identify possible entiti
 [[?]] Consider the limitations of automated entity recognition and matching when names or terms are ambiguous.
 
 </section>
+
+</article>
+
 
 # Part 2: *How* can we enrich data?
 
