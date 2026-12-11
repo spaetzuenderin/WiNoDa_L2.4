@@ -200,14 +200,14 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 ## Protagonists
 Let's introduce our protagonists - their questions and anwsers will guide you through this course:
 
-![Kai](images/Kai_protagonist.PNG) Kai, a collection curator at the Natural History Museum, wants to digitise his collections.
+![Kai](images/Kai_protagonist.png) Kai, a collection curator at the Natural History Museum, wants to digitise his collections.
 
-![Dave](images/Dave_protagonist.PNG) Dave, a Data Scientist at the museum, lends a lot of support and technical expertise for optimising digital workflows to this project.
+![Dave](images/Dave_protagonist.png) Dave, a Data Scientist at the museum, lends a lot of support and technical expertise for optimising digital workflows to this project.
 
 
-![Susan](images/Susan_protagonist.PNG) Susan, a distinguished entomologist, 
+![Susan](images/Susan_protagonist.png) Susan, a distinguished entomologist, 
 
-![Anita](images/Anita_protagonist.PNG) and Anita, a graduate student in archaeobotany,work with data from the museum collection. 
+![Anita](images/Anita_protagonist.png) and Anita, a graduate student in archaeobotany,work with data from the museum collection. 
 They also support Kai’s digitisation project as taxonomic expert (Susan) and data entry staff (Anita).
 
 ![Winnie](images/Winnie_protagonist.PNG) The team is backed up by Winnie, who works as a data steward at a data competency centre.
