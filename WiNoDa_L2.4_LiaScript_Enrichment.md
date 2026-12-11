@@ -133,7 +133,7 @@ The course language is English.
 ## Learning Objectives
 
 <details>
-<summary>__Learning Objective Matrix on the Topic of Research Data Management (RDM)__</summary>
+<summary>__Learning Objective Matrix on the Topic of Research Data Management (LOM-RDM)__</summary>
 
 The course creators of WiNoDa Knowledge lab used the **Learning Objective Matrix on the Topic of Research Data Management (RDM)** (from here on: LOM-RDM) as a basis the for the creation of OER. Learning objectives from the LOM-RDM can be identified by their unique identfier: Subject-ID_Topic-ID-sequential-number.
 
@@ -145,7 +145,7 @@ The course creators of WiNoDa Knowledge lab used the **Learning Objective Matrix
 </details>
 
 <details>
-<summary>__WiNoDa specific adaptions__</summary>
+<summary>__WiNoDa specific adaptions (LOM-NSC)__</summary>
 
 Where necessary and appropriate, the generic learning objectives of the LOM-ROM where **adapted to fit the specific needs of the WiNoDa community,** i.e. researchers, collection managers and other persons working with object-related data from natural science collections and the history of the Earth and humanity. Adapted learning objectives received a new ID.  
 
@@ -168,7 +168,7 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 
 ---
 
-> XXXX hier unsere LZM zitieren.
+> Schwartz, A. L. (2026). Learning Objectives Matrix for Object-Related Data in Natural Science Collections (LOM-NSC) (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24985419
 
 ---
 </details>
