@@ -1528,7 +1528,7 @@ They help
 >  **PIDs are treated extensively in the WiNoDa courses on**
 >> **Reusing Object-related Research Data.** 2026 by Sophie Kobialka (ORCID: https://orcid.org/0000-0002-6255-0652) as part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0. (DOI forthcoming.)
 >and
->>**Searching for object-related research data.** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947), all of whom are part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.(DOI forthcoming.)
+>>**Searching for object-related research data.** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947), all of whom are part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0. (DOI forthcoming.)
 
 
 
@@ -1794,7 +1794,8 @@ Integrating heterogeneous data sources means creating meaningful connections bet
 </section>
 >[!TIP] 
 >**To learn more about Named Entity Recognition (NER) check the WiNoDa course:**
->>**ATR 3 – Deep Dive: Transcription and semantic enrichment.** © 2026 by Asta v. Schröder (ORCID: [https://orcid.org/0009-0007-5852-771X](https://orcid.org/0009-0007-5852-771X)) as part of WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit [https://creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0). (DOI forthcoming)
+>>**ATR 3 – Deep Dive: Transcription and semantic enrichment.** © 2026 by Asta v. Schröder (ORCID: [https://orcid.org/0009-0007-5852-771X](https://orcid.org/0009-0007-5852-771X)) as part of WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit [https://creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0). Zenodo. (https://doi.org/10.5281/zenodo.25041980)
+
 
 ### Example 1: Archaeology
 
