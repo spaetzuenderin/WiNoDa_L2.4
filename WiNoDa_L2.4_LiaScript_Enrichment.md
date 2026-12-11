@@ -1,6 +1,6 @@
 <!--
-author:   Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879)
-email:    asta.vonschroeder@dainst.de, alschwartz@gfbio.org
+author:   Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Kristin Sauerland (GFBio)(https://orcid.org/0000-0002-0003-1259), all of whom are part of the WiNoDa Knowledge Lab.
+email:    asta.vonschroeder@dainst.de, alschwartz@gfbio.org, ksauerland@gfbio.org
 version:  1
 
 language: en
@@ -2332,3 +2332,63 @@ https://osm.wikidata.link/
 
 WikiShootMe!
 https://wikishootme.toolforge.org
+
+## Attribution page
+<article>
+This course was created as part of
+
+![Logo WiNoDa Knowledge Lab](images/Attribution/WiNoDa-logo.png)<!-- width="30%"-->
+
+---
+
+![CC BY icon](images/Attribution/by.png)<!-- width="10%"-->
+
+**Enrichment & contextualisation of object-related collection data ** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Kristin Sauerland (GFBio)(https://orcid.org/0000-0002-0003-1259), all of whom are part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0.
+
+To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
+
+---
+
+**Text:** Dr. Asta von Schröder, with Anna Lisa Schwartz and Kristin Sauerland
+
+**Layout and Design:** Dr. Asta von Schröder 
+
+**Creation in LiaScript:** Dr. Asta von Schröder 
+
+
+**We would like to thank for their peer review and valuable feedback:**
+
+- N. N.
+- N. N.
+
+(Institution)
+
+---
+
+![Images of WiNoDa personas' minifigures standing in a row, below: attribution text.](images/Attribution/Attribution-minfigures.png)<!-- width="50%"-->
+
+Images of minifigures and Lego bricks rendered using BrickLink Studio.
+
+LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this material.
+
+---
+## AI
+We may use AI tools to assist with some or all of the following tasks as needed:
+
+- Planning course structure and content.
+- Creation and revision of teaching materials (e.g. slides, summaries, visualisations, LiaScript markdown).
+- Generation of exercises, quizzes or case studies.
+- Translations
+
+All content created or edited in this way is carefully checked and selected by us.
+
+---
+## Funding
+
+![Funder's logo: Federal Ministry of Research, Technology and Space](images/Attribution/BMFTR_en_DTP_CMYK_gef_durch.jpg)<!-- width="30%"-->
+
+![Funder's logo: NextGenerationEU](images/Attribution/EN_Funded_by_the_European_Union_RGB_POS.png)<!-- width="30%"-->
+
+</article>
+
+
